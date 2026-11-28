@@ -1,0 +1,21 @@
+{
+ "buildings": 161,
+ "by_damage": [
+  50,
+  48,
+  38,
+  25
+ ],
+ "tallest": 45.60504984919727,
+ "scene_tris": 455512,
+ "unique_meshes": 295,
+ "nav_blockers": 984,
+ "fires": 80,
+ "smoke": 30,
+ "embers": 39,
+ "blocked_streets": 16,
+ "island_size": [
+  371,
+  352
+ ]
+}
