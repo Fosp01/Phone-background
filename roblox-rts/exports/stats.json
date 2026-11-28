@@ -1,0 +1,10 @@
+{
+ "unique_meshes": 179,
+ "instances": 3609,
+ "buildings": 1102,
+ "nav_blockers": 4784,
+ "fires": 80,
+ "smoke": 42,
+ "blocked_streets": 22,
+ "scene_tris": 860682
+}
